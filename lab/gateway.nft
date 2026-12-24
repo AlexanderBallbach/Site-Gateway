@@ -1,0 +1,14 @@
+# Loaded only inside the lab's gateway namespace.
+table inet gateway {
+  counter outside_in { }
+  counter outside_fwd { }
+  chain input {
+    type filter hook input priority filter; policy drop;
+    iif "lo" accept
+    iifname "outside0" counter name outside_in log prefix "OUTSIDE-IN " group 5 drop
+  }
+  chain forward {
+    type filter hook forward priority filter; policy drop;
+    iifname "outside0" counter name outside_fwd log prefix "OUTSIDE-FWD " group 5 drop
+  }
+}

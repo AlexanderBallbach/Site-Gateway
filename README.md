@@ -2,7 +2,7 @@
 
 A planned open-source kit that turns a small, cheap router into a locked front door for one pump station or water plant.
 
-> **Status: plan only.** There is no working code here yet. Do not use anything in this repository to protect a real site.
+> **Status: early lab prototype.** Build steps 1 and 2 of 8 work against a simulated pump. Nobody can get in remotely yet, not even an approved operator. Do not use anything in this repository to protect a real site.
 
 ## Why
 
@@ -20,6 +20,7 @@ Many small utilities have only a few staff and nobody working on security. Good 
 
 ## Where to look
 
+- [lab/](lab/): a test you can run on one Linux machine, with a simulated pump.
 - [PLAN.md](PLAN.md): the prototype, its build steps and its tests.
 - [RESEARCH.md](RESEARCH.md): the evidence, other missing tools, and how sure we are.
 
@@ -36,4 +37,4 @@ Please do not post addresses, passwords or network details of a real site.
 
 ## License
 
-[Apache License 2.0](LICENSE). The research and drafts were written with substantial help from AI (Claude).
+[Apache License 2.0](LICENSE). The research, drafts and code were written with substantial help from AI (Claude).

@@ -48,7 +48,7 @@ A gateway can still hide those controllers completely. A read-only filter for th
 
 ## Build steps
 
-Each step ends in something that can be shown working.
+Each step ends in something that can be shown working. Steps 1 and 2 are done in the [lab](lab/), using plain Linux firewall rules in place of OpenWrt. The rest is not started.
 
 1. **Show the problem.** Build the simulated pump with no protection, and show it can be reached from outside.
 2. **Close the door.** Add the gateway, block everything inbound, and show the pump can no longer be reached.
@@ -76,6 +76,6 @@ Each step ends in something that can be shown working.
 
 ## Limits and open questions
 
-- **Not checked yet.** This plan comes from reading documentation and parts of the source code. None of these projects has been run for it.
+- **Not checked yet.** This plan comes from reading documentation and parts of the source code. None of the projects in the parts table has been run for it. The lab uses only its own scripts and the pymodbus library.
 - **Login server address.** NetBird's standard setup expects [a publicly reachable server and domain name](https://docs.netbird.io/selfhosted/selfhosted-quickstart). The lab will try a private address first.
 - **Hardware.** A real router is needed for step 8, and a real MicroLogix controller only for PCCC work.

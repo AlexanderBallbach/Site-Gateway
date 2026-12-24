@@ -19,7 +19,7 @@ The order is a judgment, weighing harm prevented against what a small project co
 
 | Rank | Missing tool | What exists today | What is missing |
 | --- | --- | --- | --- |
-| 1 | Site gateway kit | [OpenZiti](https://github.com/openziti/ziti), [NetBird](https://github.com/netbirdio/netbird), [conduitgate](https://github.com/jkobierczynski/conduitgate) | One installable package for a cheap router, made for operators who are not network engineers |
+| 1 | Site gateway kit | [OpenZiti](https://github.com/openziti/ziti), [NetBird](https://github.com/netbirdio/netbird), [Pangolin](https://github.com/fosrl/pangolin), [NethSecurity](https://nethsecurity.org/), [conduitgate](https://github.com/jkobierczynski/conduitgate) | One installable package for a cheap router, made for people who are not network engineers, with changes refused until approved |
 | 2 | Controller backup and change alarm | Commercial products such as [Copia](https://www.copia.io/git-based-source-control); a new project, [plc-backup-and-version-manager](https://github.com/zenvosoft/plc-backup-and-version-manager) | A proven open tool that keeps an offline copy of the program and warns when the running one differs |
 | 3 | Federation between private networks | Single-network tools such as [Headscale](https://github.com/juanfont/headscale) | A way for two independently run networks to share one service without merging |
 | 4 | Forgotten-modem finder | Shodan, Censys and CISA's free scanning | A guided site walk and bill check that finds modems nobody wrote down, then tests only those the owner confirms |
@@ -40,5 +40,6 @@ Private networks reduce exposure but do not make the devices inside safe. A stol
 
 - The attack facts come from government notices and news reports, linked above.
 - "Missing" means it was not found in web and GitHub searches on one day. Corrections are welcome.
+- Pangolin overlaps most with the site gateway. It already offers outbound-only site connections and access for outside contractors. The README lists what still seems to be missing.
 - For conduitgate, containd and headmesh, the documentation was read but nothing was run. Most other small projects were judged from their GitHub listings.
 - Whether NetBird or OpenZiti has since added federation was not confirmed.

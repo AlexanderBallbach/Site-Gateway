@@ -2,9 +2,22 @@
 
 ## Goal
 
-Show that one small gateway can hide a pump controller from the internet, let the right person in, and stop them changing anything without a second approval. The pump is simulated, so nothing real can be damaged.
+Show that one small gateway can hide a private network from the internet, let the right person in, and stop them changing anything without a second approval.
 
-The prototype is finished when every test below passes in a lab. It will still not be ready for a real utility, which would need an outside security review first.
+The first worked example is a pump station. The pump is simulated, so nothing real can be damaged.
+
+The prototype is finished when every test below passes in a lab. It will still not be ready for a real site, which would need an outside security review first.
+
+## Core and add-ons
+
+The gateway is split so that it can serve any small network, not only water systems.
+
+| Part | What it covers | Build steps |
+| --- | --- | --- |
+| Core | Closed front door, encrypted tunnel, personal logins, status page, installer | 1, 2, 3, 5, 7, 8 |
+| Equipment add-ons | Read-only access and approved changes, for one kind of equipment at a time | 4, 6 |
+
+The core treats whatever sits behind it as a list of addresses each person may reach. An add-on understands one protocol well enough to tell reading from changing. Modbus comes first, for the pump. Without a matching add-on, a person who is let through can do anything that equipment allows, and the status page must say so.
 
 ## Lab layout
 

@@ -1,8 +1,8 @@
-"""Outside test machine: one ordinary TCP connection to the lab pump and one
-tank-level read. Fixed address, read-only: it contains no write calls."""
-import json, socket
+"""One ordinary TCP connection to a fixed lab address (the pump unless "screen"
+or "gateway" is named) and one tank-level read. It contains no write calls."""
+import json, socket, sys
 from pymodbus.client import ModbusTcpClient
-HOST = "10.66.20.20"
+HOST = {"pump": "10.66.20.20", "screen": "10.66.20.30", "gateway": "10.66.30.1"}[(sys.argv[1:] or ["pump"])[0]]
 out = {"connected": False, "level": None, "error": None}
 try:
     socket.create_connection((HOST, 502), timeout=3).close()
